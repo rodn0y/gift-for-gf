@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="Небольшое новогоднее письмо для тебя">
+  <title>Письмо для тебя</title>
+  <style>
+    :root{color-scheme:dark;--night:#0b1018;--night2:#202a3c;--cream:#fffaf2;--ink:#302824;--muted:#71655d;--gold:#bd9a5d;--rose:#8e3948}
+    *{box-sizing:border-box}html{min-height:100%;scroll-behavior:smooth}body{margin:0;min-height:100dvh;padding:24px 16px calc(24px + env(safe-area-inset-bottom));display:grid;place-items:center;overflow-x:hidden;color:var(--cream);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% 0%,#2b3650 0%,var(--night) 65%)}
+    #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;opacity:.62}main{position:relative;width:min(100%,440px);margin:auto;z-index:1}.screen{animation:appear .55s ease both}.hidden{display:none!important}
+    .intro{text-align:center}.eyebrow{color:#e8d5aa;letter-spacing:.16em;text-transform:uppercase;font-size:.72rem}.intro h1{font:500 clamp(2rem,9vw,3rem)/1.08 Georgia,serif;margin:12px 0 10px}.intro p{color:#d8d5d4;margin:0 0 24px}.envelope{width:min(88vw,390px);aspect-ratio:3/2;height:auto;padding:0;margin:0 auto 24px;display:block;position:relative;border:0;border-radius:0;background:transparent;box-shadow:none;cursor:pointer;overflow:visible}.envelope img{width:100%;height:100%;display:block;object-fit:contain}.envelope.opening{opacity:.75}.seal{display:none}
+    .card{position:relative;padding:32px 24px 26px;border-radius:5px;background:linear-gradient(145deg,#fffdf8,var(--cream));color:var(--ink);box-shadow:0 26px 80px #0009;border:1px solid #cbb98f}.card:after{content:"";position:absolute;inset:9px;border:1px solid #bd9a5d55;border-radius:2px;pointer-events:none}.ornament{text-align:center;color:#9e7b43;font:italic 21px Georgia,serif;letter-spacing:.28em}.card h2{position:relative;font:500 clamp(1.9rem,8vw,2.4rem)/1.12 Georgia,serif;text-align:center;margin:9px 0 14px;letter-spacing:-.025em}.rule{height:1px;width:60px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 20px}.copy{position:relative;color:var(--muted);text-align:center;font:400 1rem/1.72 Georgia,"Times New Roman",serif;margin:0 0 21px}.copy strong{color:var(--ink);font-weight:700}.actions{position:relative;display:grid;gap:10px}.btn{width:100%;min-height:48px;border:1px solid #a7874d;border-radius:4px;padding:15px 16px;background:linear-gradient(125deg,#273147,#141a26);color:#f5e8ca;font:600 .9rem system-ui;letter-spacing:.025em;cursor:pointer;transition:transform .15s,filter .15s}.btn:active,.choice:active{transform:scale(.985)}.btn.secondary{background:#f1e8d9;color:#40372d;border-color:#928064}.btn.soft{background:#fff;color:var(--ink)}.btn.runner{background:#f1e8d9;color:#40372d;border:1px solid #928064;box-shadow:0 2px 0 #b6a17f;font-weight:600;will-change:transform;touch-action:manipulation}.choices{position:relative;display:grid;gap:10px}.choice{width:100%;min-height:52px;padding:13px 14px;display:flex;align-items:center;gap:12px;text-align:left;border:1px solid #c8a76666;border-radius:4px;background:#fff;color:var(--ink);cursor:pointer}.choice:hover,.choice:focus-visible{border-color:#a9823e;background:#fffaf0}.icon{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:50%;background:#c8a7661e;color:#8c6d39;font-size:16px}.choice b,.choice small{display:block}.choice b{font-size:.92rem}.choice small{color:var(--muted);font-size:.79rem;line-height:1.35;margin-top:2px}.back{position:relative;display:block;margin:16px auto 0;padding:8px;border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer}.note{font-size:.9rem!important;margin-top:17px!important;margin-bottom:0!important}.signature{font:italic 1.1rem Georgia,serif;color:#7e543e}.toast{position:fixed;z-index:5;bottom:20px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);padding:12px 16px;border-radius:14px;background:#fff9ef;color:#352b2a;box-shadow:0 8px 30px #0006;text-align:center}.date-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;position:relative}.date-grid .choice{justify-content:center;text-align:center;padding:11px 4px;font-size:.83rem}
+    .letter-art{width:72px;height:50px;margin:4px auto 12px;position:relative;border:1px solid #c6aa76;border-radius:2px;background:linear-gradient(145deg,#f3e7d1,#dfcda9);box-shadow:0 5px 12px #352b2a22}.letter-art:before,.letter-art:after{content:"";position:absolute;inset:0}.letter-art:before{background:linear-gradient(145deg,transparent 49%,#c9b48e 50%,transparent 51%),linear-gradient(35deg,transparent 49%,#d7c29d 50%,transparent 51%)}.letter-art:after{inset:auto;width:13px;height:13px;left:28px;top:17px;border-radius:50%;background:#9c4c4b;border:1px solid #e8d3ab;box-shadow:0 1px 4px #46302a66}.custom-label{position:relative;display:block;margin:18px 0 7px;color:var(--muted);font-size:.88rem}textarea{position:relative;width:100%;padding:12px;border:1px solid #c8a76688;border-radius:4px;background:#fff;color:var(--ink);font:inherit;resize:vertical}textarea:focus{outline:2px solid #bd9a5d88}
+    @media(max-width:380px){body{padding-left:12px;padding-right:12px}.card{padding:28px 19px 22px}.date-grid{grid-template-columns:repeat(2,1fr)}.date-grid .choice:last-child{grid-column:auto}}
+    @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes openEnvelope{35%{transform:scale(1.025)}100%{transform:scale(.97);opacity:0}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <main>
+    <section class="screen intro" id="s0">
+      <div class="eyebrow">письмо для тебя</div>
+      <h1>Несколько тёплых<br>слов для тебя</h1>
+      <p>Открой, когда будет минутка</p>
+      <button class="envelope" id="envelope" aria-label="Открыть письмо" onclick="openLetter()"><img src="envelope.png" alt="Кремовый конверт с красной печатью в форме сердца"></button>
+      <div class="eyebrow">нажми, чтобы открыть</div>
+    </section>
+
+    <section class="screen card hidden" id="s1">
+      <div class="ornament" aria-hidden="true">♡</div><h2 id="greetingTitle">С наступающим<br>Новым годом,<br>моя хорошая</h2><div class="rule"></div>
+      <p class="copy">Пусть новый год будет к тебе бережным. Пусть в нём станет чуть больше спокойствия, сил и поводов улыбаться — даже если сейчас не всё складывается легко.<br><br>Я хочу, чтобы ты знала: <strong>ты мне очень дорога</strong>. Тебе не нужно сейчас быть весёлой или всё успевать. Просто будь собой — этого уже достаточно.<br><br>А ещё я очень хочу, чтобы среди всех забот у тебя случился один по-настоящему тёплый праздничный день. Я буду рад провести его вместе, когда тебе будет удобно.</p>
+      <div class="actions"><button class="btn" onclick="go('s2')">У меня есть одна идея</button><button class="btn secondary runner" id="noBtn" onclick="go('sNo')">Мне пока не до планов</button></div>
+      <p class="copy note">В Новый год отдыхай так, как хочется тебе. Это приглашение — на любой удобный день каникул или позже.</p>
+    </section>
+
+    <section class="screen card hidden" id="s2">
+      <div class="ornament">приглашение</div><h2>Проведём один вечер вместе?</h2><div class="rule"></div>
+      <p class="copy">Хочу пригласить тебя погулять и провести время вдвоём. Можем выбрать Шахты или Новочеркасск — как тебе будет удобнее.<br><br><strong>Я угощаю и всё организую.</strong> До места доберёмся удобным способом, так что тебе не нужно переживать о расходах. А если сейчас не время — правда, всё хорошо.</p>
+      <div class="actions"><button class="btn" onclick="go('s3')">Выбрать, как проведём вечер</button><button class="btn secondary" onclick="go('sNo')">Пока не уверена / не сейчас</button></div>
+      <button class="back" onclick="go('s1')">← Вернуться к письму</button>
+    </section>
+
+    <section class="screen card hidden" id="s3">
+      <div class="ornament">на выбор</div><h2>Какой вечер тебе ближе?</h2><div class="rule"></div>
+      <p class="copy">Выбирай, что звучит уютнее. Это только идея — можем придумать что-то своё.</p>
+      <div class="choices">
+        <button class="choice" onclick="pickFormat('Кино и ужин')"><span class="icon">I</span><span><b>Кино и ужин</b><small>Сеанс, потом поужинаем в уютном месте</small></span></button>
+        <button class="choice" onclick="pickFormat('Кафе и настольная игра')"><span class="icon">II</span><span><b>Кафе и настольная игра</b><small>Посидим в тепле, поболтаем и сыграем</small></span></button>
+        <button class="choice" onclick="pickFormat('Прогулка по праздничному центру')"><span class="icon">III</span><span><b>Прогулка по праздничному центру</b><small>Огни города, горячий напиток и без спешки</small></span></button>
+      </div>
+      <label class="custom-label" for="customFormat">Или предложи свой вариант</label><textarea id="customFormat" rows="2" maxlength="160" placeholder="Например: просто посидеть и поговорить"></textarea>
+      <div class="actions"><button class="btn" onclick="chooseCustom()">Выбрать мой вариант</button></div><button class="back" onclick="go('s2')">← Назад</button>
+    </section>
+
+    <section class="screen card hidden" id="s4">
+      <div class="ornament">✧</div><h2>Когда тебе удобно?</h2><div class="rule"></div>
+      <p class="copy">Праздничные выходные — со 2 по 11 января. Отметь день, если тебе удобно; можно выбрать несколько или предложить свой вариант.</p>
+      <div class="date-grid">
+        <button class="choice" onclick="toggleDate(this,'2 января')"><span><b>2 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'3 января')"><span><b>3 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'4 января')"><span><b>4 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'5 января')"><span><b>5 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'6 января')"><span><b>6 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'7 января')"><span><b>7 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'8 января')"><span><b>8 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'9 января')"><span><b>9 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'10 января')"><span><b>10 янв.</b></span></button><button class="choice" onclick="toggleDate(this,'11 января')"><span><b>11 янв.</b></span></button>
+      </div><button class="back" onclick="go('s3')">← Выбрать другой формат</button>
+      <div class="actions"><button class="btn" onclick="finishDates()">Продолжить к ответу</button><button class="btn secondary" onclick="finish('предложу день позже')">Пока не знаю — напишу позже</button></div>
+    </section>
+
+    <section class="screen card hidden" id="sNo">
+      <div class="ornament">♡</div><h2>Тогда просто обниму словами</h2><div class="rule"></div>
+      <p class="copy">Спасибо, что прочитала. Ничего решать и объяснять не нужно. Пусть в новом году у тебя будет больше лёгких дней и людей рядом, с которыми спокойно.<br><br>Я рядом, если захочется поговорить. С Новым годом, хорошая 🤍</p>
+      <div class="actions"><button class="btn secondary" onclick="sendReply('Сейчас мне непросто, поэтому пока не готова планировать. Спасибо за письмо.')">Отправить ему ответ в Telegram</button><button class="btn soft" onclick="go('s1')">Прочитать письмо ещё раз</button></div>
+      <p class="copy note signature">Обнимаю. Твой человек</p>
+    </section>
+  </main>
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    let format='',dates=[];
+    function tg(){return window.Telegram?.WebApp||null}
+    function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});if(tg()?.HapticFeedback)tg().HapticFeedback.impactOccurred('light')}
+    function openLetter(){const envelope=document.getElementById('envelope');if(matchMedia('(prefers-reduced-motion: reduce)').matches){go('s1');return}envelope.classList.add('opening');setTimeout(()=>go('s1'),520)}
+    function pickFormat(value){format=value;dates=[];document.querySelectorAll('.date-grid .choice').forEach(b=>{b.style.background='#fff';b.style.borderColor='#c8a76666'});go('s4')}
+    function chooseCustom(){const value=document.getElementById('customFormat').value.trim();if(!value){document.getElementById('customFormat').focus();return}pickFormat(value)}
+    function toggleDate(button,day){if(dates.includes(day)){dates=dates.filter(d=>d!==day);button.style.background='#fff';button.style.borderColor='#c8a76666'}else{dates.push(day);button.style.background='#f3e8d2';button.style.borderColor='#a9823e'}}
+    function finishDates(){finish(dates.length?dates.sort((a,b)=>parseInt(a)-parseInt(b)).join(', '):'пока не знаю, напишу позже')}
+    function finish(day){const msg=`Я прочитала твоё письмо. Мне понравилась идея: «${format||'пока не знаю, что выбрать'}». По дате: ${day}.`;sendReply(msg)}
+    function sendReply(message){const url='https://t.me/lrodn0yl?text='+encodeURIComponent(message);const app=tg();if(app?.HapticFeedback)app.HapticFeedback.notificationOccurred('success');if(app?.initData)app.openTelegramLink(url);else window.open(url,'_blank','noopener')}
+    let toastTimer;function showToast(message){const el=document.getElementById('toast');el.textContent=message;el.classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.add('hidden'),10000)}
+    window.addEventListener('load',()=>{const app=tg();if(app?.initData){app.ready();app.expand();app.setHeaderColor('#101522');app.setBackgroundColor('#101522')}});
+    const noBtn=document.getElementById('noBtn');let escapeCount=0;function evade(e){if(e)e.preventDefault();if(escapeCount>=3){noBtn.style.transform='';return}escapeCount++;const maxX=Math.max(0,Math.min(84,(innerWidth-noBtn.getBoundingClientRect().width)/2-12));const x=(Math.random()-.5)*2*maxX;const y=(Math.random()-.5)*56;noBtn.style.transform=`translate(${x}px,${y}px)`;if(escapeCount===3)noBtn.textContent='Хорошо, больше не убегаю';}noBtn.addEventListener('pointerenter',evade);noBtn.addEventListener('touchstart',evade,{passive:false});noBtn.addEventListener('focus',evade);
+    const canvas=document.getElementById('snow'),ctx=canvas.getContext('2d');let flakes=[];function resize(){const dpr=Math.min(devicePixelRatio||1,2);canvas.width=innerWidth*dpr;canvas.height=innerHeight*dpr;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';ctx.setTransform(dpr,0,0,dpr,0,0);flakes=Array.from({length:Math.min(55,Math.floor(innerWidth/7))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.8+.5,v:Math.random()*.45+.15}))}function snow(){ctx.clearRect(0,0,innerWidth,innerHeight);ctx.fillStyle='#fff2d2';for(const f of flakes){ctx.globalAlpha=.25+f.r/3;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.v;if(f.y>innerHeight+3){f.y=-3;f.x=Math.random()*innerWidth}}ctx.globalAlpha=1;requestAnimationFrame(snow)}addEventListener('resize',resize);resize();snow();
+  </script>
+</body>
+</html>
