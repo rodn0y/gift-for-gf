@@ -37,7 +37,7 @@
 
     <section class="screen card hidden" id="s2">
       <div class="ornament">приглашение</div><h2>Проведём один вечер вместе?</h2><div class="rule"></div>
-      <p class="copy">Хочу пригласить тебя погулять и провести время вдвоём. Можем выбрать Шахты или Новочеркасск — как тебе будет удобнее.<br><br><strong>Я угощаю и всё организую.</strong> До места доберёмся удобным способом, так что тебе не нужно переживать о расходах. А если сейчас не время — правда, всё хорошо.</p>
+      <p class="copy">Хочу пригласить тебя погулять и провести время вдвоём. Можем выбрать Шахты или Новочеркасск — как тебе будет удобнее.<br><br><strong>Все ради того, чтобы могла хотя бы один день расслабится и не думать о проблемах.</strong> Тебе не нужно переживать о расходах. А если сейчас не время — правда, всё хорошо.</p>
       <div class="actions"><button class="btn" onclick="go('s3')">Выбрать, как проведём вечер</button><button class="btn secondary" onclick="go('sNo')">Пока не уверена / не сейчас</button></div>
       <button class="back" onclick="go('s1')">← Вернуться к письму</button>
     </section>
@@ -46,9 +46,9 @@
       <div class="ornament">на выбор</div><h2>Какой вечер тебе ближе?</h2><div class="rule"></div>
       <p class="copy">Выбирай, что звучит уютнее. Это только идея — можем придумать что-то своё.</p>
       <div class="choices">
-        <button class="choice" onclick="pickFormat('Кино и ужин')"><span class="icon">I</span><span><b>Кино и ужин</b><small>Сеанс, потом поужинаем в уютном месте</small></span></button>
-        <button class="choice" onclick="pickFormat('Кафе и настольная игра')"><span class="icon">II</span><span><b>Кафе и настольная игра</b><small>Посидим в тепле, поболтаем и сыграем</small></span></button>
-        <button class="choice" onclick="pickFormat('Прогулка по праздничному центру')"><span class="icon">III</span><span><b>Прогулка по праздничному центру</b><small>Огни города, горячий напиток и без спешки</small></span></button>
+        <button class="choice" onclick="pickFormat('Кино и ужин')"><span class="icon">I</span><span><b>Кино и ужин</b><small>Домашний сеанс, потом поужинаем чего бы тебе хотелось</small></span></button>
+        <button class="choice" onclick="pickFormat('Кафе и прогулка')"><span class="icon">II</span><span><b>Прогуляемся, выберем заведение, где проведем время</b><small>Посидим в тепле и поболтаем</small></span></button>
+        <button class="choice" onclick="pickFormat('Приедь')"><span class="icon">III</span><span><b>Приеду проведу праздничное время с тобой</b><small>Чтобы не пришлось тебе суетиться, приеду и проведем время вместе</small></span></button>
       </div>
       <label class="custom-label" for="customFormat">Или предложи свой вариант</label><textarea id="customFormat" rows="2" maxlength="160" placeholder="Например: просто посидеть и поговорить"></textarea>
       <div class="actions"><button class="btn" onclick="chooseCustom()">Выбрать мой вариант</button></div><button class="back" onclick="go('s2')">← Назад</button>
@@ -65,9 +65,9 @@
 
     <section class="screen card hidden" id="sNo">
       <div class="ornament">♡</div><h2>Тогда просто обниму словами</h2><div class="rule"></div>
-      <p class="copy">Спасибо, что прочитала. Ничего решать и объяснять не нужно. Пусть в новом году у тебя будет больше лёгких дней и людей рядом, с которыми спокойно.<br><br>Я рядом, если захочется поговорить. С Новым годом, хорошая 🤍</p>
+      <p class="copy">Спасибо, что прочитала. Ничего решать и объяснять не нужно. Пусть в новом году у тебя будет больше лёгких дней и людей рядом, с которыми спокойно.<br><br>Я рядом, если захочется поговорить. С Новым годом, моя хорошая 🤍</p>
       <div class="actions"><button class="btn secondary" onclick="sendReply('Сейчас мне непросто, поэтому пока не готова планировать. Спасибо за письмо.')">Отправить ему ответ в Telegram</button><button class="btn soft" onclick="go('s1')">Прочитать письмо ещё раз</button></div>
-      <p class="copy note signature">Обнимаю. Твой человек</p>
+      <p class="copy note signature">Обнимаю. Твой главный фанат</p>
     </section>
   </main>
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
