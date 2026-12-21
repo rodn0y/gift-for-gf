@@ -1,7 +1,7 @@
-<!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
+<!DOCTYPE html>
+<!-- saved from url=(0033)file:///F:/gift-for-gf/index.html -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#101522">
   <meta name="description" content="Небольшое новогоднее письмо для тебя">
@@ -15,10 +15,27 @@
     .letter-art{width:72px;height:50px;margin:4px auto 12px;position:relative;border:1px solid #c6aa76;border-radius:2px;background:linear-gradient(145deg,#f3e7d1,#dfcda9);box-shadow:0 5px 12px #352b2a22}.letter-art:before,.letter-art:after{content:"";position:absolute;inset:0}.letter-art:before{background:linear-gradient(145deg,transparent 49%,#c9b48e 50%,transparent 51%),linear-gradient(35deg,transparent 49%,#d7c29d 50%,transparent 51%)}.letter-art:after{inset:auto;width:13px;height:13px;left:28px;top:17px;border-radius:50%;background:#9c4c4b;border:1px solid #e8d3ab;box-shadow:0 1px 4px #46302a66}.custom-label{position:relative;display:block;margin:18px 0 7px;color:var(--muted);font-size:.88rem}textarea{position:relative;width:100%;padding:12px;border:1px solid #c8a76688;border-radius:4px;background:#fff;color:var(--ink);font:inherit;resize:vertical}textarea:focus{outline:2px solid #bd9a5d88}
     @media(max-width:380px){body{padding-left:12px;padding-right:12px}.card{padding:28px 19px 22px}.date-grid{grid-template-columns:repeat(2,1fr)}.date-grid .choice:last-child{grid-column:auto}}
     @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes openEnvelope{35%{transform:scale(1.025)}100%{transform:scale(.97);opacity:0}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+    .calendar-box{margin:16px 0 10px;padding:14px;border:1px solid #c8a76688;border-radius:8px;background:#fffdf8;color:var(--ink);color-scheme:light}
+    .calendar-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+    .calendar-head strong{text-align:center;font:600 1rem Georgia,serif}
+    .month-nav{width:44px;height:44px;border:1px solid #bfa77c;border-radius:6px;background:#f1e8d9;color:var(--ink);font-size:1.4rem;cursor:pointer}
+    .month-nav:disabled{opacity:.4;cursor:default}
+    .calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+    .weekday{font:600 .7rem/1.8 system-ui;color:var(--muted)}
+    .calendar-day{min-width:0;min-height:38px;padding:0;border:1px solid transparent;border-radius:5px;background:#f6efe3;color:var(--ink);font:600 .9rem system-ui;cursor:pointer}
+    .calendar-day:disabled{background:transparent;color:#aaa;cursor:default}
+    .calendar-day.added{border-color:#a9823e;background:#f3e8d2}
+    .calendar-day.active{background:#273147;color:#fff4dc;border-color:#273147}
+    .calendar-hint{margin:12px 0 8px;text-align:center;color:var(--muted);font-size:.85rem}
+    .calendar-add{width:100%;min-height:44px;border:1px solid #a7874d;border-radius:5px;background:#f1e8d9;color:var(--ink);font:600 .9rem system-ui;cursor:pointer}
+    .calendar-add:disabled{opacity:.55;cursor:default}
+    .date-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 12px}
+    .date-chip{min-height:36px;padding:5px 10px;border:1px solid #a9823e;border-radius:18px;background:#f3e8d2;color:var(--ink);font:500 .8rem system-ui;cursor:pointer}
+    @media(max-width:380px){.calendar-box{padding:9px}.calendar-grid{gap:3px}.calendar-day{min-height:34px}}
   </style>
 </head>
 <body>
-  <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="snow" aria-hidden="true" width="1910" height="942" style="width: 1910px; height: 942px;"></canvas>
   <main>
     <section class="screen intro" id="s0">
       <div class="eyebrow">письмо для тебя</div>
@@ -60,9 +77,15 @@
       <div class="date-grid" id="presetDates">
         <button class="choice" data-date="2027-01-02" onclick="toggleDate(this,'2027-01-02')"><span><b>2 янв.</b></span></button><button class="choice" data-date="2027-01-03" onclick="toggleDate(this,'2027-01-03')"><span><b>3 янв.</b></span></button><button class="choice" data-date="2027-01-04" onclick="toggleDate(this,'2027-01-04')"><span><b>4 янв.</b></span></button><button class="choice" data-date="2027-01-05" onclick="toggleDate(this,'2027-01-05')"><span><b>5 янв.</b></span></button><button class="choice" data-date="2027-01-06" onclick="toggleDate(this,'2027-01-06')"><span><b>6 янв.</b></span></button><button class="choice" data-date="2027-01-07" onclick="toggleDate(this,'2027-01-07')"><span><b>7 янв.</b></span></button><button class="choice" data-date="2027-01-08" onclick="toggleDate(this,'2027-01-08')"><span><b>8 янв.</b></span></button><button class="choice" data-date="2027-01-09" onclick="toggleDate(this,'2027-01-09')"><span><b>9 янв.</b></span></button><button class="choice" data-date="2027-01-10" onclick="toggleDate(this,'2027-01-10')"><span><b>10 янв.</b></span></button><button class="choice" data-date="2027-01-11" onclick="toggleDate(this,'2027-01-11')"><span><b>11 янв.</b></span></button>
       </div>
-      <label class="custom-label" for="customDate">Или добавь удобный день через календарь</label>
-      <div class="calendar-tools"><input id="customDate" type="date" min="2027-01-02" max="2027-12-31" aria-label="Выбрать другую дату"><button type="button" onclick="addCustomDate()">Добавить дату</button></div>
+      <div class="custom-label" id="calendarLabel">Или выбери другой день в календаре</div>
+      <div class="calendar-box" aria-labelledby="calendarLabel">
+        <div class="calendar-head"><button class="month-nav" id="prevMonth" type="button" aria-label="Предыдущий месяц" onclick="changeMonth(-1)">‹</button><strong id="monthTitle" aria-live="polite"></strong><button class="month-nav" id="nextMonth" type="button" aria-label="Следующий месяц" onclick="changeMonth(1)">›</button></div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+        <p class="calendar-hint" id="calendarHint" aria-live="polite">Нажми на день, чтобы выбрать его</p>
+        <button class="calendar-add" id="addDateButton" type="button" onclick="addCustomDate()" disabled="">Добавить дату</button>
+      </div>
       <p class="selected-summary" id="selectedSummary" aria-live="polite">Пока не выбрано ни одной даты</p>
+      <div class="date-chips" id="dateChips"></div>
       <label class="custom-label" for="dateNote">Если хочешь, оставь комментарий</label><textarea id="dateNote" rows="2" maxlength="240" placeholder="Например: лучше в субботу после обеда"></textarea>
       <button class="back" onclick="go('s3')">← Выбрать другой формат</button>
       <div class="actions"><button class="btn" onclick="finishDates()">Продолжить к ответу</button><button class="btn secondary" onclick="finishLater()">Пока не знаю — договоримся позже</button></div>
@@ -86,12 +109,40 @@
     function tg(){return window.Telegram?.WebApp||null}
     function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});if(tg()?.HapticFeedback)tg().HapticFeedback.impactOccurred('light')}
     function openLetter(){const envelope=document.getElementById('envelope');if(matchMedia('(prefers-reduced-motion: reduce)').matches){go('s1');return}envelope.classList.add('opening');setTimeout(()=>go('s1'),520)}
-    function pickFormat(value){format=value;dates=[];document.querySelectorAll('#presetDates .choice').forEach(b=>b.classList.remove('selected'));updateDateSummary();go('s4')}
+    function pickFormat(value){format=value;dates=[];calendarMonth=0;pendingDate='';updateDateSummary();go('s4')}
     function chooseCustom(){const value=document.getElementById('customFormat').value.trim();if(!value){document.getElementById('customFormat').focus();return}pickFormat(value)}
     function dateLabel(iso){const [y,m,d]=iso.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})}
-    function toggleDate(button,iso){if(dates.includes(iso)){dates=dates.filter(d=>d!==iso);button.classList.remove('selected')}else{dates.push(iso);button.classList.add('selected')}updateDateSummary()}
-    function addCustomDate(){const input=document.getElementById('customDate');const iso=input.value;if(!iso)return; if(!dates.includes(iso)){dates.push(iso);const preset=document.querySelector(`#presetDates [data-date="${iso}"]`);if(preset)preset.classList.add('selected')}input.value='';updateDateSummary()}
-    function updateDateSummary(){const el=document.getElementById('selectedSummary');if(!el)return;const sorted=[...dates].sort();el.textContent=sorted.length?'Выбрано: '+sorted.map(dateLabel).join('; '):'Пока не выбрано ни одной даты'}
+    let calendarMonth=0,pendingDate='';
+    function toggleDate(button,iso){if(dates.includes(iso))dates=dates.filter(d=>d!==iso);else dates.push(iso);updateDateSummary()}
+    function changeMonth(delta){calendarMonth=Math.max(0,Math.min(11,calendarMonth+delta));pendingDate='';renderCalendar()}
+    function selectCalendarDay(iso){pendingDate=iso;renderCalendar()}
+    function addCustomDate(){if(!pendingDate||dates.includes(pendingDate))return;dates.push(pendingDate);updateDateSummary()}
+    function removeDate(iso){dates=dates.filter(d=>d!==iso);updateDateSummary()}
+    function renderCalendar(){
+      const grid=document.getElementById('calendarGrid');if(!grid)return;
+      const first=new Date(2027,calendarMonth,1),count=new Date(2027,calendarMonth+1,0).getDate();
+      document.getElementById('monthTitle').textContent=first.toLocaleDateString('ru-RU',{month:'long',year:'numeric'});
+      document.getElementById('prevMonth').disabled=calendarMonth===0;document.getElementById('nextMonth').disabled=calendarMonth===11;
+      grid.replaceChildren();
+      for(const name of ['Пн','Вт','Ср','Чт','Пт','Сб','Вс']){const el=document.createElement('span');el.className='weekday';el.textContent=name;grid.append(el)}
+      for(let i=0;i<(first.getDay()+6)%7;i++)grid.append(document.createElement('span'));
+      for(let day=1;day<=count;day++){
+        const iso='2027-'+String(calendarMonth+1).padStart(2,'0')+'-'+String(day).padStart(2,'0');
+        const button=document.createElement('button');button.type='button';button.className='calendar-day';button.textContent=day;button.disabled=iso<'2027-01-02';
+        button.classList.toggle('added',dates.includes(iso));button.classList.toggle('active',pendingDate===iso);
+        button.setAttribute('aria-label',dateLabel(iso));button.setAttribute('aria-pressed',String(pendingDate===iso));button.onclick=()=>selectCalendarDay(iso);grid.append(button);
+      }
+      document.getElementById('calendarHint').textContent=pendingDate?dateLabel(pendingDate)+(dates.includes(pendingDate)?' уже добавлена':''):'Нажми на день, чтобы выбрать его';
+      document.getElementById('addDateButton').disabled=!pendingDate||dates.includes(pendingDate);
+    }
+    function updateDateSummary(){
+      const el=document.getElementById('selectedSummary');if(!el)return;
+      const sorted=[...dates].sort();el.textContent=sorted.length?'Выбранные даты':'Пока не выбрано ни одной даты';
+      document.querySelectorAll('#presetDates .choice').forEach(b=>{const selected=dates.includes(b.dataset.date);b.classList.toggle('selected',selected);b.setAttribute('aria-pressed',String(selected))});
+      const chips=document.getElementById('dateChips');chips.replaceChildren();
+      for(const iso of sorted){const chip=document.createElement('button');chip.type='button';chip.className='date-chip';chip.textContent=dateLabel(iso)+' ×';chip.setAttribute('aria-label','Убрать '+dateLabel(iso));chip.onclick=()=>removeDate(iso);chips.append(chip)}
+      renderCalendar();
+    }
     function finishDates(){if(!dates.length){showToast('Выбери хотя бы одну дату или нажми «Пока не знаю — напишу позже»');return}responseMode='invite';const payload=makePayload('invite');openTelegramMessage(telegramMessage(payload));saveToSheet(payload)}
     function finishLater(){dates=[];updateDateSummary();responseMode='later';const payload=makePayload('later');openTelegramMessage(telegramMessage(payload));saveToSheet(payload)}
     function makePayload(kind){return {token:RESPONSE_TOKEN,invitation_id:INVITATION_ID,event:kind,format:format||'',dates:[...dates].sort(),date_note:document.getElementById('dateNote')?.value.trim()||'',status:kind==='declined'?'not_ready':(kind==='later'?'later':'interested'),created_at:new Date().toISOString()}}
@@ -106,5 +157,6 @@
     const noBtn=document.getElementById('noBtn');let escapeCount=0;let noBtnUnlocked=false;function unlockNoButton(){noBtnUnlocked=true;noBtn.style.transform='';noBtn.textContent='Теперь можно нажать — я не настаиваю';noBtn.setAttribute('aria-label','Теперь можно спокойно отказаться от планов');noBtn.classList.add('runner-unlocked')}function evade(e){if(noBtnUnlocked)return;if(e.type==='pointerenter'&&e.pointerType!=='mouse')return;if(escapeCount>=2){unlockNoButton();return}if(e.cancelable)e.preventDefault();escapeCount++;const x=(Math.random()-.5)*34;const y=(Math.random()>.5?1:-1)*(42+Math.random()*28);noBtn.style.transform=`translate(${x}px,${y}px)`;if(escapeCount===2){window.setTimeout(unlockNoButton,420)}}noBtn.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')evade(e)});noBtn.addEventListener('touchstart',evade,{passive:false});
     const canvas=document.getElementById('snow'),ctx=canvas.getContext('2d');let flakes=[];function resize(){const dpr=Math.min(devicePixelRatio||1,2);canvas.width=innerWidth*dpr;canvas.height=innerHeight*dpr;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';ctx.setTransform(dpr,0,0,dpr,0,0);flakes=Array.from({length:Math.min(55,Math.floor(innerWidth/7))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.8+.5,v:Math.random()*.45+.15}))}function snow(){ctx.clearRect(0,0,innerWidth,innerHeight);ctx.fillStyle='#fff2d2';for(const f of flakes){ctx.globalAlpha=.25+f.r/3;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.v;if(f.y>innerHeight+3){f.y=-3;f.x=Math.random()*innerWidth}}ctx.globalAlpha=1;requestAnimationFrame(snow)}addEventListener('resize',resize);resize();snow();
   </script>
-</body>
-</html>
+
+
+</body></html>
